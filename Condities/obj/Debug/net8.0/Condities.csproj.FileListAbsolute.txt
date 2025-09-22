@@ -1,0 +1,14 @@
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/bin/Debug/net8.0/Condities
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/bin/Debug/net8.0/Condities.deps.json
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/bin/Debug/net8.0/Condities.runtimeconfig.json
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/bin/Debug/net8.0/Condities.dll
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/bin/Debug/net8.0/Condities.pdb
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.GeneratedMSBuildEditorConfig.editorconfig
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.AssemblyInfoInputs.cache
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.AssemblyInfo.cs
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.csproj.CoreCompileInputs.cache
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.dll
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/refint/Condities.dll
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.pdb
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/Condities.genruntimeconfig.cache
+/Users/huzeyfeyer/Desktop/NetFramework/Condities/obj/Debug/net8.0/ref/Condities.dll
